@@ -25,6 +25,7 @@ const Footer = () => {
                 justifyContent: "center",
               }}
             >
+            
               <div
                 className="footer-address"
                 style={{

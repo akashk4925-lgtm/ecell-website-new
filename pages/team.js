@@ -17,7 +17,7 @@ import { team2026 } from "@/staticdata/TeamsData/Team2026";
 import Link from 'next/link';
 import { orange } from "@mui/material/colors";
 
-const prof = "https://ik.imagekit.io/ecelliitbhu/website/rajnesh_tyagi.png?tr=w-300,h-360";
+const prof = "https://ik.imagekit.io/ecelliitbhu/website/Team%202026/Prof.%20Manoj%20kumar%20meshram?updatedAt=1796915290867";
 
 const Team = () => {
   return (
@@ -68,9 +68,9 @@ const Team = () => {
             UNDER THE GUIDANCE OF
           </h2>
           <div className="our-team" style={{ margin: "auto" }}>
-            <Image src={prof}  width={300} height={360} className="img-responsive" alt="team member" unoptimized/>
+            <Image src={prof} width={300} height={360} className="img-responsive img-contain" alt="Dr. Manoj Kumar Meshram" unoptimized />
             <div className="team-content">
-              <h3 className="name">PROF. RAJNESH TYAGI</h3>
+              <h3 className="name">DR. MANOJ KUMAR MESHRAM</h3>
               <span className="post">PROF. INCHARGE, E-CELL</span>
             </div>
           </div>
@@ -88,11 +88,11 @@ const Team = () => {
           >
             CORE TEAM MEMBERS
           </h2>
-           <TeamLayout teamData={team2026}/> 
-          
+          <TeamLayout teamData={team2026} />
+
           <div className="sm:flex justify-center">
 
-        <div className="m-4">
+            <div className="m-4">
               <Link href="/team2025-26">
                 <h2 style={{
                   fontSize: "1.5rem",
@@ -108,7 +108,7 @@ const Team = () => {
               </Link>
             </div>
 
-        <div className="m-4">
+            <div className="m-4">
               <Link href="/team2024-25">
                 <h2 style={{
                   fontSize: "1.5rem",
@@ -123,70 +123,70 @@ const Team = () => {
                 </h2>
               </Link>
             </div>
-    
-        <div className="m-4">
-          <Link href="/team2023-24">
-              <h2
-                style={{
-                  fontSize: "1.5rem",
-                  textAlign: "center",
-                  width: "100%",
-                  backgroundColor: "#fa8231",  
-                  color: "white",  
-                  padding: "0.6rem",  
-                  borderRadius: "0.6rem" 
-                }}
-              >
-                TEAM OF {team2023.session}
-              </h2>
-              
-            
-          </Link>
-          </div>
+
+            <div className="m-4">
+              <Link href="/team2023-24">
+                <h2
+                  style={{
+                    fontSize: "1.5rem",
+                    textAlign: "center",
+                    width: "100%",
+                    backgroundColor: "#fa8231",
+                    color: "white",
+                    padding: "0.6rem",
+                    borderRadius: "0.6rem"
+                  }}
+                >
+                  TEAM OF {team2023.session}
+                </h2>
 
 
-          <div className="m-4">
-          <Link href="/team2022-23">
-          
-              <h2
-                style={{
-                  fontSize: "1.5rem",
-                  textAlign: "center",
-                  width: "100%",
-                  backgroundColor: "#fa8231",  
-                  color: "white",  
-                  padding: "0.6rem",  
-                  borderRadius: "0.6rem"  
-                }}
-              >
-                TEAM OF {team2022.session}
-              </h2>
-           
-          </Link>
+              </Link>
+            </div>
+
+
+            <div className="m-4">
+              <Link href="/team2022-23">
+
+                <h2
+                  style={{
+                    fontSize: "1.5rem",
+                    textAlign: "center",
+                    width: "100%",
+                    backgroundColor: "#fa8231",
+                    color: "white",
+                    padding: "0.6rem",
+                    borderRadius: "0.6rem"
+                  }}
+                >
+                  TEAM OF {team2022.session}
+                </h2>
+
+              </Link>
+            </div>
+
+            <div className="m-4">
+              <Link href="/team2021-22">
+
+
+                <h2
+                  style={{
+                    fontSize: "1.5rem",
+                    textAlign: "center",
+                    width: "100%",
+                    backgroundColor: "#fa8231",
+                    color: "white",
+                    padding: "0.6rem",
+                    borderRadius: "0.6rem"
+                  }}
+                >
+                  TEAM OF {team2021.session}
+                </h2>
+
+              </Link>
+            </div>
           </div>
 
-          <div className="m-4">
-           <Link href="/team2021-22">
-          
-            
-              <h2
-                style={{
-                  fontSize: "1.5rem",
-                  textAlign: "center",
-                  width: "100%",
-                  backgroundColor: "#fa8231",  
-                  color: "white",  
-                  padding: "0.6rem",  
-                  borderRadius: "0.6rem"  
-                }}
-              >
-                TEAM OF {team2021.session}
-              </h2>
-            
-          </Link>
-          </div>
-          </div>
-         
         </div>
       </div>
       <Footer />

@@ -5,7 +5,7 @@ export const team2021 = {
     session: "2021-22",
     presidents: [{
         name: "HARSHIT SHUKLA",
-        image: "HARSHIT_SHUKLA.jpg",
+        image: "https://ik.imagekit.io/ecelliitbhu/website/Team%202021/HARSHIT_SHUKLA.jpg",
         post: "VICE PRESIDENT E-CELL",
         email: "mailto:harshitshukla.eee18@iitbhu.ac.in",
         linkedin: "https://www.linkedin.com/in/harshitshuklaiitbhu/",
@@ -13,7 +13,7 @@ export const team2021 = {
     },
     {
         name: "AMIT KUMAR BAHETI",
-        image: "AMIT_KUMAR_BAHETI.jpg",
+        image: "https://ik.imagekit.io/ecelliitbhu/website/Team%202021/AMIT_KUMAR_BAHETI.jpg",
         post: "ASSOCIATE VICE PRESIDENT E-CELL",
         email: "mailto:amit.krbaheti.eee19@iitbhu.ac.in",
         linkedin: "https://www.linkedin.com/in/amitkumarbaheti/",
@@ -21,7 +21,7 @@ export const team2021 = {
     },],
     verticalHeads: [{
         name: "AATISHYA SOOD",
-        image: "AATISHYA_SOOD.jpg",
+        image: "https://ik.imagekit.io/ecelliitbhu/website/Team%202021/AATISHYA_SOOD.jpg",
         position: "WEB AND BRANDING HEAD",
         email: "mailto:aatishya.sood.met19@itbhu.ac.in",
         linkedin: "https://www.linkedin.com/in/aatishya-sood-5699081a7",
@@ -29,7 +29,7 @@ export const team2021 = {
     },
     {
         name: "AMIT KUMAR JHA",
-        image: "AMIT_KUMAR_JHA.jpg",
+        image: "https://ik.imagekit.io/ecelliitbhu/website/Team%202021/AMIT_KUMAR_JHA.jpg",
         position: "SAP HEAD",
         email: "mailto:amit.kumarjha.met19@itbhu.ac.in",
         linkedin: "https://www.linkedin.com/in/amit-jha-96022618b",
@@ -37,7 +37,7 @@ export const team2021 = {
     },
     {
         name: "ANSHUL SINGH",
-        image: "ANSHUL_SINGH.jpeg",
+        image: "https://ik.imagekit.io/ecelliitbhu/website/Team%202021/ANSHUL_SINGH.jpeg",
         position: "STUDENT BODY HEAD, CISCO THINGQ",
         email: "mailto:anshul.singh.met19@itbhu.ac.in",
         linkedin: "https://www.linkedin.com/in/anshul-singh-b58790197",
@@ -45,7 +45,7 @@ export const team2021 = {
     },
     {
         name: "ABHISHEK NAVNEET FARDE",
-        image: "ABHISHEK_NAVNEET_FARDE.jpeg",
+        image: "https://ik.imagekit.io/ecelliitbhu/website/Team%202021/ABHISHEK_NAVNEET_FARDE.jpeg",
         position: "EVENTS HEAD",
         email: "mailto:abhisheknfarde.mec18@itbhu.ac.in",
         linkedin: "https://www.linkedin.com/in/abhishek-farde-95b871194",
@@ -53,7 +53,7 @@ export const team2021 = {
     },
     {
         name: "ANMOL GOYAL",
-        image: "ANMOL_GOYAL.jpeg",
+        image: "https://ik.imagekit.io/ecelliitbhu/website/Team%202021/ANMOL_GOYAL.jpeg",
         position: "STRATEGIC RELATIONS HEAD",
         email: "mailto:anmol.goyal.civ19@itbhu.ac.in",
         linkedin: "https://www.linkedin.com/in/anmol-goyal-324852194",
@@ -61,7 +61,7 @@ export const team2021 = {
     },
     {
         name: "ARSHAD KHAN",
-        image: "ARSHAD_KHAN.jpeg",
+        image: "https://ik.imagekit.io/ecelliitbhu/website/Team%202021/ARSHAD_KHAN.jpeg",
         position: "RIEU HEAD",
         email: "mailto:mdarshadkhan.bme18@itbhu.ac.in",
         linkedin: "https://www.linkedin.com/in/mohammed-arshad-khan-0b766a191",
